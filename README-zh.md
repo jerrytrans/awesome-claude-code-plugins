@@ -222,6 +222,7 @@
 - [enterprise-security-reviewer](./plugins/enterprise-security-reviewer)
 - [legal-advisor](./plugins/legal-advisor)
 - [legal-compliance-checker](./plugins/legal-compliance-checker)
+- [gidocs](https://github.com/jerrytrans/gidocs-claude) - Vietnamese law lookup for Claude: search 168,000+ published Vietnamese legal documents, read exact Article text, check validity and amending/replacing documents, with citations. Remote MCP connector + skill, read-only, no API key.
 - [shellgate](./plugins/shellgate)
 - [web-security-guard](./plugins/web-security-guard)
 - [agent-safety-preflight](./plugins/agent-safety-preflight)
